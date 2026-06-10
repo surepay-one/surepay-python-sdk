@@ -6,7 +6,7 @@ from typing import Generic, List, TypeVar
 T = TypeVar("T")
 
 
-@dataclass(frozen=True, slots=True)
+@dataclass(frozen=True)
 class ListResult(Generic[T]):
     items: List[T]
     total: int
