@@ -1,0 +1,19 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "surepay"
+version = "0.1.0"
+description = "Official Python SDK for the SurePay Payment Gateway API"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/surepay-one/surepay-python-sdk"
+Repository = "https://github.com/surepay-one/surepay-python-sdk"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
