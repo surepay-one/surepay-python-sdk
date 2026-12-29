@@ -7,7 +7,7 @@ Official Python client library for the [SurePay](https://surepay.one) Merchant A
 
 ## Requirements
 
-- Python 3.9+
+- Python 3.10+
 - Zero non-stdlib dependencies
 
 ## Install
